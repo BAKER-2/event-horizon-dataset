@@ -1,0 +1,7 @@
+# Large generated tables: recreate them with the notebook (too big for GitHub)
+data/**/players.parquet
+data/**/player_stats.parquet
+data/**/purchases.parquet
+data/**/achievements.parquet
+.ipynb_checkpoints/
+.DS_Store

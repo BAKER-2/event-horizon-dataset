@@ -1,0 +1,129 @@
+country,region,currency,store,product,list_price_local,list_price_usd
+United States,North America,USD,Steam,standard,69.99,69.99
+United States,North America,USD,Steam,deluxe,79.99,79.99
+United States,North America,USD,Steam,complete,79.99,79.99
+United States,North America,USD,Steam,dlc,19.99,19.99
+United States,North America,USD,Console,standard,69.99,69.99
+United States,North America,USD,Console,deluxe,79.99,79.99
+United States,North America,USD,Console,complete,79.99,79.99
+United States,North America,USD,Console,dlc,19.99,19.99
+Canada,North America,CAD,Steam,standard,89.99,65.69
+Canada,North America,CAD,Steam,deluxe,104.99,76.64
+Canada,North America,CAD,Steam,complete,104.99,76.64
+Canada,North America,CAD,Steam,dlc,24.99,18.24
+Canada,North America,CAD,Console,standard,89.99,65.69
+Canada,North America,CAD,Console,deluxe,104.99,76.64
+Canada,North America,CAD,Console,complete,104.99,76.64
+Canada,North America,CAD,Console,dlc,24.99,18.24
+United Kingdom,Europe,GBP,Steam,standard,59.99,76.19
+United Kingdom,Europe,GBP,Steam,deluxe,69.99,88.89
+United Kingdom,Europe,GBP,Steam,complete,69.99,88.89
+United Kingdom,Europe,GBP,Steam,dlc,14.99,19.04
+United Kingdom,Europe,GBP,Console,standard,69.99,88.89
+United Kingdom,Europe,GBP,Console,deluxe,79.99,101.59
+United Kingdom,Europe,GBP,Console,complete,79.99,101.59
+United Kingdom,Europe,GBP,Console,dlc,19.99,25.39
+Germany,Europe,EUR,Steam,standard,69.99,76.29
+Germany,Europe,EUR,Steam,deluxe,79.99,87.19
+Germany,Europe,EUR,Steam,complete,79.99,87.19
+Germany,Europe,EUR,Steam,dlc,19.99,21.79
+Germany,Europe,EUR,Console,standard,79.99,87.19
+Germany,Europe,EUR,Console,deluxe,89.99,98.09
+Germany,Europe,EUR,Console,complete,89.99,98.09
+Germany,Europe,EUR,Console,dlc,24.99,27.24
+France,Europe,EUR,Steam,standard,69.99,76.29
+France,Europe,EUR,Steam,deluxe,79.99,87.19
+France,Europe,EUR,Steam,complete,79.99,87.19
+France,Europe,EUR,Steam,dlc,19.99,21.79
+France,Europe,EUR,Console,standard,79.99,87.19
+France,Europe,EUR,Console,deluxe,89.99,98.09
+France,Europe,EUR,Console,complete,89.99,98.09
+France,Europe,EUR,Console,dlc,24.99,27.24
+Spain,Europe,EUR,Steam,standard,69.99,76.29
+Spain,Europe,EUR,Steam,deluxe,79.99,87.19
+Spain,Europe,EUR,Steam,complete,79.99,87.19
+Spain,Europe,EUR,Steam,dlc,19.99,21.79
+Spain,Europe,EUR,Console,standard,79.99,87.19
+Spain,Europe,EUR,Console,deluxe,89.99,98.09
+Spain,Europe,EUR,Console,complete,89.99,98.09
+Spain,Europe,EUR,Console,dlc,24.99,27.24
+Italy,Europe,EUR,Steam,standard,69.99,76.29
+Italy,Europe,EUR,Steam,deluxe,79.99,87.19
+Italy,Europe,EUR,Steam,complete,79.99,87.19
+Italy,Europe,EUR,Steam,dlc,19.99,21.79
+Italy,Europe,EUR,Console,standard,79.99,87.19
+Italy,Europe,EUR,Console,deluxe,89.99,98.09
+Italy,Europe,EUR,Console,complete,89.99,98.09
+Italy,Europe,EUR,Console,dlc,24.99,27.24
+Poland,Europe,PLN,Steam,standard,299.0,74.75
+Poland,Europe,PLN,Steam,deluxe,339.0,84.75
+Poland,Europe,PLN,Steam,complete,339.0,84.75
+Poland,Europe,PLN,Steam,dlc,89.0,22.25
+Poland,Europe,PLN,Console,standard,349.0,87.25
+Poland,Europe,PLN,Console,deluxe,399.0,99.75
+Poland,Europe,PLN,Console,complete,399.0,99.75
+Poland,Europe,PLN,Console,dlc,99.0,24.75
+Japan,Asia,JPY,Steam,standard,8980.0,60.17
+Japan,Asia,JPY,Steam,deluxe,10280.0,68.88
+Japan,Asia,JPY,Steam,complete,10280.0,68.88
+Japan,Asia,JPY,Steam,dlc,2580.0,17.29
+Japan,Asia,JPY,Console,standard,8980.0,60.17
+Japan,Asia,JPY,Console,deluxe,10280.0,68.88
+Japan,Asia,JPY,Console,complete,10280.0,68.88
+Japan,Asia,JPY,Console,dlc,2580.0,17.29
+South Korea,Asia,KRW,Steam,standard,79800.0,57.46
+South Korea,Asia,KRW,Steam,deluxe,90800.0,65.38
+South Korea,Asia,KRW,Steam,complete,90800.0,65.38
+South Korea,Asia,KRW,Steam,dlc,22800.0,16.42
+South Korea,Asia,KRW,Console,standard,79800.0,57.46
+South Korea,Asia,KRW,Console,deluxe,90800.0,65.38
+South Korea,Asia,KRW,Console,complete,90800.0,65.38
+South Korea,Asia,KRW,Console,dlc,22800.0,16.42
+Australia,Oceania,AUD,Steam,standard,109.95,72.57
+Australia,Oceania,AUD,Steam,deluxe,124.95,82.47
+Australia,Oceania,AUD,Steam,complete,124.95,82.47
+Australia,Oceania,AUD,Steam,dlc,29.95,19.77
+Australia,Oceania,AUD,Console,standard,124.95,82.47
+Australia,Oceania,AUD,Console,deluxe,144.95,95.67
+Australia,Oceania,AUD,Console,complete,144.95,95.67
+Australia,Oceania,AUD,Console,dlc,34.95,23.07
+Brazil,Latin America,BRL,Steam,standard,249.9,44.98
+Brazil,Latin America,BRL,Steam,deluxe,289.9,52.18
+Brazil,Latin America,BRL,Steam,complete,289.9,52.18
+Brazil,Latin America,BRL,Steam,dlc,69.9,12.58
+Brazil,Latin America,BRL,Console,standard,349.9,62.98
+Brazil,Latin America,BRL,Console,deluxe,399.9,71.98
+Brazil,Latin America,BRL,Console,complete,399.9,71.98
+Brazil,Latin America,BRL,Console,dlc,99.9,17.98
+Mexico,Latin America,MXN,Steam,standard,1299.0,71.45
+Mexico,Latin America,MXN,Steam,deluxe,1499.0,82.45
+Mexico,Latin America,MXN,Steam,complete,1499.0,82.45
+Mexico,Latin America,MXN,Steam,dlc,399.0,21.95
+Mexico,Latin America,MXN,Console,standard,1599.0,87.95
+Mexico,Latin America,MXN,Console,deluxe,1799.0,98.95
+Mexico,Latin America,MXN,Console,complete,1799.0,98.95
+Mexico,Latin America,MXN,Console,dlc,499.0,27.45
+India,Asia,INR,Steam,standard,3499.0,41.29
+India,Asia,INR,Steam,deluxe,3999.0,47.19
+India,Asia,INR,Steam,complete,3999.0,47.19
+India,Asia,INR,Steam,dlc,999.0,11.79
+India,Asia,INR,Console,standard,4999.0,58.99
+India,Asia,INR,Console,deluxe,5699.0,67.25
+India,Asia,INR,Console,complete,5699.0,67.25
+India,Asia,INR,Console,dlc,1399.0,16.51
+Saudi Arabia,Middle East,SAR,Steam,standard,279.0,74.41
+Saudi Arabia,Middle East,SAR,Steam,deluxe,319.0,85.08
+Saudi Arabia,Middle East,SAR,Steam,complete,319.0,85.08
+Saudi Arabia,Middle East,SAR,Steam,dlc,79.0,21.07
+Saudi Arabia,Middle East,SAR,Console,standard,279.0,74.41
+Saudi Arabia,Middle East,SAR,Console,deluxe,319.0,85.08
+Saudi Arabia,Middle East,SAR,Console,complete,319.0,85.08
+Saudi Arabia,Middle East,SAR,Console,dlc,79.0,21.07
+Jordan,Middle East,USD,Steam,standard,69.99,69.99
+Jordan,Middle East,USD,Steam,deluxe,79.99,79.99
+Jordan,Middle East,USD,Steam,complete,79.99,79.99
+Jordan,Middle East,USD,Steam,dlc,19.99,19.99
+Jordan,Middle East,USD,Console,standard,69.99,69.99
+Jordan,Middle East,USD,Console,deluxe,79.99,79.99
+Jordan,Middle East,USD,Console,complete,79.99,79.99
+Jordan,Middle East,USD,Console,dlc,19.99,19.99

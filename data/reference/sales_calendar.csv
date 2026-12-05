@@ -1,0 +1,21 @@
+event_name,start_date,end_date,product,discount_pct
+Summer sales 2025,2025-06-26,2025-07-10,standard,0.0
+Summer sales 2025,2025-06-26,2025-07-10,deluxe,0.0
+Black Friday 2025,2025-11-24,2025-12-01,standard,0.2
+Black Friday 2025,2025-11-24,2025-12-01,deluxe,0.2
+Holiday sales 2025,2025-12-18,2026-01-05,standard,0.25
+Holiday sales 2025,2025-12-18,2026-01-05,deluxe,0.25
+Pre-DLC sale,2026-01-22,2026-01-28,standard,0.25
+Pre-DLC sale,2026-01-22,2026-01-28,deluxe,0.25
+Summer sales 2026,2026-06-25,2026-07-09,standard,0.33
+Summer sales 2026,2026-06-25,2026-07-09,complete,0.33
+Summer sales 2026,2026-06-25,2026-07-09,dlc,0.2
+Black Friday 2026,2026-11-23,2026-11-30,standard,0.5
+Black Friday 2026,2026-11-23,2026-11-30,complete,0.5
+Black Friday 2026,2026-11-23,2026-11-30,dlc,0.4
+Holiday sales 2026,2026-12-17,2027-01-04,standard,0.5
+Holiday sales 2026,2026-12-17,2027-01-04,complete,0.5
+Holiday sales 2026,2026-12-17,2027-01-04,dlc,0.5
+Spring sale 2027,2027-03-18,2027-03-25,standard,0.6
+Spring sale 2027,2027-03-18,2027-03-25,complete,0.6
+Spring sale 2027,2027-03-18,2027-03-25,dlc,0.6

@@ -1,0 +1,57 @@
+table,column,dtype,description
+players,player_id,int32,Player key (one player = one copy on one platform)
+players,country,category,Country of the store account
+players,platform,category,"PS5, Xbox, Steam or Switch 2"
+players,store,category,Steam or Console (price list used)
+players,region,category,World region of the country
+purchases,purchase_id,int32,"Purchase key, numbered in time order"
+purchases,player_id,int32,Player key (one player = one copy on one platform)
+purchases,product,category,"standard, deluxe, complete (base game) or dlc"
+purchases,purchased_at,datetime64[ms],Purchase timestamp (pre-orders: order time)
+purchases,is_preorder,bool,True if bought before release
+purchases,currency,category,Local currency of the price
+purchases,list_price_local,float64,Full price in local currency
+purchases,discount_pct,float64,Sale discount (0.25 = 25% off)
+purchases,price_paid_local,float64,Price paid in local currency
+purchases,price_paid_usd,float64,Price paid in USD
+purchases,refunded,bool,True if the purchase was refunded
+purchases,refund_at,datetime64[ms],Refund timestamp (empty if none)
+player_stats,player_id,int32,Player key (one player = one copy on one platform)
+player_stats,playtime_hours,float64,Total hours played by the snapshot date
+player_stats,snapshot_date,datetime64[ms],Date playtime was measured
+achievements,player_id,int32,Player key (one player = one copy on one platform)
+achievements,achievement_id,int16,"Achievement key (1-10 story chapters, 11-40 side)"
+achievements,unlocked_at,datetime64[ms],Unlock timestamp
+achievement_list,achievement_id,int16,"Achievement key (1-10 story chapters, 11-40 side)"
+achievement_list,name,object,Achievement name
+achievement_list,type,object,story or side
+reviews,review_id,int32,"Review key, numbered in time order"
+reviews,player_id,int32,Player key (one player = one copy on one platform)
+reviews,platform,object,"PS5, Xbox, Steam or Switch 2"
+reviews,review_at,datetime64[ms],Review timestamp
+reviews,playtime_at_review,float64,Hours played when the review was written
+reviews,rating_type,category,"thumbs (Steam) or stars (PS5, Xbox)"
+reviews,rating,int8,"Steam: 1 = recommended, 0 = not; consoles: 1 to 5 stars"
+pricing,country,object,Country of the store account
+pricing,region,object,World region of the country
+pricing,currency,object,Local currency of the price
+pricing,store,object,Steam or Console (price list used)
+pricing,product,object,"standard, deluxe, complete (base game) or dlc"
+pricing,list_price_local,float64,Full price in local currency
+pricing,list_price_usd,float64,Full price in USD at a fixed rate
+sales_calendar,event_name,object,Sale name
+sales_calendar,start_date,datetime64[ms],First day of the sale
+sales_calendar,end_date,datetime64[ms],Last day of the sale
+sales_calendar,product,object,"standard, deluxe, complete (base game) or dlc"
+sales_calendar,discount_pct,float64,Sale discount (0.25 = 25% off)
+daily_summary,date,datetime64[ms],Calendar day
+daily_summary,platform,object,"PS5, Xbox, Steam or Switch 2"
+daily_summary,region,object,World region of the country
+daily_summary,country,object,Country of the store account
+daily_summary,product,object,"standard, deluxe, complete (base game) or dlc"
+daily_summary,units,int32,Copies sold that day
+daily_summary,gross_revenue_usd,float64,Revenue before refunds
+daily_summary,refunds,int32,Refunds processed that day
+daily_summary,refunded_usd,float64,Money returned that day
+daily_summary,net_units,int32,units - refunds
+daily_summary,net_revenue_usd,float64,gross_revenue_usd - refunded_usd
